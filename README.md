@@ -116,17 +116,17 @@ ultraman/
 ```bash
 # 在你的项目根目录
 mkdir -p .claude/skills
-git clone https://github.com/<your-name>/ultraman-skill .claude/skills/ultraman
+git clone https://github.com/0xSkybreaker/ultraman-skill .claude/skills/ultraman
 ```
 
 ### 方式二：作为全局 Skill
 
 ```bash
 # Linux / macOS
-git clone https://github.com/<your-name>/ultraman-skill ~/.claude/skills/ultraman
+git clone https://github.com/0xSkybreaker/ultraman-skill ~/.claude/skills/ultraman
 
 # Windows (PowerShell)
-git clone https://github.com/<your-name>/ultraman-skill $env:USERPROFILE\.claude\skills\ultraman
+git clone https://github.com/0xSkybreaker/ultraman-skill $env:USERPROFILE\.claude\skills\ultraman
 ```
 
 安装后，在 Claude Code 中打开该项目，Skill 会被自动发现。
